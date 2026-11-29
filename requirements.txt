@@ -1,0 +1,9 @@
+Pillow>=10,<13
+sounddevice>=0.5,<1
+PyAudioWPatch>=0.2.12.6,<0.3; sys_platform == 'win32'
+pyserial>=3.5,<4
+vosk>=0.3.45,<0.4
+shazamio>=0.8,<1
+imageio-ffmpeg>=0.6,<1
+kokoro-onnx>=0.5,<0.7
+audioop-lts>=0.2,<1; python_version >= '3.13'

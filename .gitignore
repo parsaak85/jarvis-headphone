@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+models/
+tools/
+jarvis-settings.json
+*.wav
+*.m4a
+firmware/build/
+captures/
+logs/
